@@ -1,0 +1,29 @@
+body {
+    font-family: sans-serif;
+}
+table, th, td {
+    border: 1px solid;
+    border-collapse: collapse;
+    padding: 5px;
+}
+.form-group {
+    margin: 10px 10px;
+}
+.radio-group {
+    margin: 10px 10px;
+}
+button {
+    padding: 10px 20px;
+    margin: 10px 15px;
+}
+button {
+    background-color: lightgreen;
+    border: padding 10px 10px;
+    border-radius: 5px; 
+    transition: 0.3s ease;
+}
+button:hover {
+    background-color: pink;
+    transition: 0.3s ease;
+    transform: translateY(-2px); 
+}
